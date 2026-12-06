@@ -157,6 +157,8 @@ a:hover { text-decoration: underline; }
 .btn--tg { background: var(--tg); box-shadow: 0 10px 30px rgba(42, 171, 238, 0.25); }
 .btn--vk { background: var(--vk); box-shadow: 0 10px 30px rgba(0, 119, 255, 0.22); }
 .btn--max { background: var(--max); box-shadow: 0 10px 30px rgba(124, 92, 255, 0.25); }
+.btn--soon { opacity: 0.45; cursor: not-allowed; box-shadow: none; }
+.btn--soon:hover { transform: none; opacity: 0.45; }
 
 .phone {
   background: linear-gradient(180deg, #1c2a3d, #141f2d);
@@ -305,6 +307,8 @@ a:hover { text-decoration: underline; }
 .channel:hover { border-color: rgba(245, 166, 35, 0.4); }
 .channel__name { display: block; font-weight: 700; margin-bottom: 0.3rem; }
 .channel__hint { color: var(--muted); font-size: 0.9rem; }
+.channel--soon { opacity: 0.5; cursor: default; }
+.channel--soon:hover { border-color: var(--line); }
 
 .cta-final {
   text-align: center;
