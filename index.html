@@ -3,218 +3,627 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Шабашка Новороссия — подработки и шабашки в ДНР, ЛНР, Запорожье и Херсоне. Бот в Telegram, VK и MAX." />
-  <title>Шабашка Новороссия — подработки рядом</title>
+  <title>Шабашка Новороссия — подработки и заказы в ДНР, ЛНР, Запорожье и Херсоне</title>
+  <meta name="description" content="«Шабашка Новороссия» — бот для поиска подработок и разовых заказов. Умные объявления с ИИ, поиск по 2 968 населённым пунктам, биржа заказов, подписки, чат, отзывы и чёрный список. Работает в Telegram и ВКонтакте." />
+  <meta name="keywords" content="шабашка, подработка, ДНР, ЛНР, Запорожье, Херсон, Донецк, Луганск, Мелитополь, Геническ, заказы, исполнители, бот, Telegram, ВКонтакте" />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://rabotanr.online/" />
-  <link rel="icon" type="image/svg+xml" href="logo.svg" />
-  <link rel="apple-touch-icon" href="LogoRabotaNR.png" />
+  <meta name="theme-color" content="#071426" />
+  <link rel="icon" type="image/png" sizes="32x32" href="logo-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="logo-192.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="Шабашка Новороссия" />
+  <meta property="og:url" content="https://rabotanr.online/" />
+  <meta property="og:title" content="Шабашка Новороссия — подработки и заказы рядом с домом" />
+  <meta property="og:description" content="Умные объявления с ИИ, поиск по городу и категории, биржа заказов, подписки на новые объявления, чат и отзывы. Telegram и ВКонтакте." />
+  <meta property="og:image" content="https://rabotanr.online/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Шабашка Новороссия — подработки и заказы рядом с домом" />
+  <meta name="twitter:description" content="Бот для поиска подработок и исполнителей в ДНР, ЛНР, Запорожской и Херсонской областях." />
+  <meta name="twitter:image" content="https://rabotanr.online/og-image.png" />
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Шабашка Новороссия",
+    "url": "https://rabotanr.online/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Telegram, VK, MAX",
+    "description": "Бот для размещения и поиска объявлений о подработке и разовых заказах в ДНР, ЛНР, Запорожской и Херсонской областях.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
+    "areaServed": ["Донецкая Народная Республика", "Луганская Народная Республика", "Запорожская область", "Херсонская область"]
+  }
+  </script>
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
 
-  <header class="header">
-    <div class="container header__inner">
-      <a class="logo" href="/">
-        <img class="logo__img" src="logo.svg" alt="Шабашка" width="40" height="40" />
-        <span class="logo__text">Шабашка <em>Новороссия</em></span>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Шабашка Новороссия — на главную">
+        <img class="brand-logo" src="logo-192.png" alt="Логотип Шабашка Новороссия" width="46" height="46" />
+        <span class="brand-text">
+          <strong>Шабашка</strong>
+          <span>Новороссия</span>
+        </span>
       </a>
-      <nav class="nav">
+
+      <nav class="nav-desktop" aria-label="Основная навигация">
         <a href="#features">Возможности</a>
+        <a href="#how">Как работает</a>
+        <a href="#exchange">Биржа</a>
         <a href="#tariffs">Тарифы</a>
-        <a href="#channels">Каналы</a>
-        <a href="https://vk.com/rabotanr" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-tg btn-sm" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Открыть бота</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Мобильная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как работает</a>
+        <a href="#exchange">Биржа</a>
+        <a href="#tariffs">Тарифы</a>
+        <a href="#safety">Безопасность</a>
+        <a href="#faq">Вопросы</a>
+        <a href="rules.html">Правила</a>
         <a href="privacy.html">Конфиденциальность</a>
       </nav>
+      <div class="mobile-menu-cta">
+        <a class="btn btn-tg btn-block" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+        <a class="btn btn-vk btn-block" href="https://vk.com/rabotanr" target="_blank" rel="noopener">Открыть во ВКонтакте</a>
+      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero container">
-      <div class="hero__content">
-        <p class="eyebrow">ДНР · ЛНР · Запорожье · Херсон</p>
-        <h1>Подработки без бесконечного поиска по чатам</h1>
-        <p class="hero__lead">
-          «Шабашка Новороссия» — бот для разовых работ и услуг.
-          Разместите объявление или найдите исполнителя по городу и категории.
-          Одна лента — в Telegram, VK и MAX.
-        </p>
-        <div class="cta-row" id="bots">
-          <a class="btn btn--tg" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
-          <a class="btn btn--vk" href="https://vk.com/rabotanr" target="_blank" rel="noopener">Открыть в VK</a>
-          <a class="btn btn--max btn--soon" href="#channels" aria-disabled="true" title="Бот в MAX запускается — следите за новостями">MAX — скоро</a>
-        </div>
-        <p class="hero__note">
-          Сообщество и новости:
-          <a href="https://vk.com/rabotanr" target="_blank" rel="noopener">vk.com/rabotanr</a> ·
-          <a href="https://t.me/rabota_nr" target="_blank" rel="noopener">t.me/rabota_nr</a>
-        </p>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+        <span class="hero-grid-lines"></span>
       </div>
-      <div class="hero__card">
-        <div class="phone">
-          <div class="phone__brand">
-            <img src="logo.svg" alt="Логотип Шабашка" width="72" height="72" />
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="badge"><span class="badge-dot"></span>ДНР · ЛНР · Запорожье · Херсон</p>
+          <h1>Подработки и заказы <span class="grad">рядом с домом</span></h1>
+          <p class="hero-lead">
+            «Шабашка Новороссия» — бот для разовых работ и услуг. Опишите задачу своими словами — ИИ оформит объявление, а бот найдёт исполнителя или заказ в вашем городе. Одна лента — в Telegram и ВКонтакте.
+          </p>
+
+          <div class="cta-row" id="start-buttons">
+            <a class="btn btn-tg btn-lg" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">
+              <span class="btn-icon" aria-hidden="true">✈</span> Открыть в Telegram
+            </a>
+            <a class="btn btn-vk btn-lg" href="https://vk.com/rabotanr" target="_blank" rel="noopener">
+              <span class="btn-icon" aria-hidden="true">VK</span> Открыть во ВКонтакте
+            </a>
+            <span class="btn btn-max btn-lg is-soon" aria-disabled="true" title="Бот в MAX готовится к запуску">
+              MAX <small>скоро</small>
+            </span>
           </div>
-          <div class="phone__msg">🔧 Нужны грузчики на 3 часа — Донецк</div>
-          <div class="phone__msg phone__msg--alt">⚡ Подработка: помощь на складе</div>
-          <div class="phone__msg">🛠 Сантехник на замену смесителя</div>
-          <div class="phone__pill">Поиск · Подписки · Отклик</div>
+
+          <ul class="hero-points">
+            <li>Бесплатно</li>
+            <li>Проверка объявлений</li>
+            <li>Без комиссии сервиса за сделку</li>
+          </ul>
+
+          <div class="stats" aria-label="Цифры сервиса">
+            <div class="stat">
+              <strong><span data-count="4">4</span></strong>
+              <span>региона</span>
+            </div>
+            <div class="stat">
+              <strong><span data-count="2968">2 968</span></strong>
+              <span>населённых пунктов</span>
+            </div>
+            <div class="stat">
+              <strong><span data-count="19">19</span></strong>
+              <span>категорий работ</span>
+            </div>
+            <div class="stat">
+              <strong><span data-count="2">2</span></strong>
+              <span>площадки уже работают</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <span class="gear gear-1">
+            <svg viewBox="0 0 100 100" fill="none"><path d="M50 10l6 3 7-1 4 6 7 2 2 7 6 4-1 7 4 6-4 6 1 7-6 4-2 7-7 2-4 6-7-1-6 3-6-3-7 1-4-6-7-2-2-7-6-4 1-7-4-6 4-6-1-7 6-4 2-7 7-2 4-6 7 1 6-3z" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="14" stroke="currentColor" stroke-width="2"/></svg>
+          </span>
+          <span class="gear gear-2">
+            <svg viewBox="0 0 100 100" fill="none"><path d="M50 10l6 3 7-1 4 6 7 2 2 7 6 4-1 7 4 6-4 6 1 7-6 4-2 7-7 2-4 6-7-1-6 3-6-3-7 1-4-6-7-2-2-7-6-4 1-7-4-6 4-6-1-7 6-4 2-7 7-2 4-6 7 1 6-3z" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="14" stroke="currentColor" stroke-width="2"/></svg>
+          </span>
+
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="chat-head">
+              <img src="logo-192.png" alt="" width="34" height="34" />
+              <div class="chat-head-text">
+                <strong>Шабашка Новороссия</strong>
+                <span>бот · онлайн</span>
+              </div>
+              <span class="chat-bot-tag">bot</span>
+            </div>
+            <div class="chat-body">
+              <div class="msg msg-user">Нужен электрик в Макеевке: заменить проводку в комнате. Материал есть.</div>
+              <div class="msg msg-bot">
+                <span class="ai-tag">✨ Умное объявление</span>
+                Готово! Заголовок: «Электрик на замену проводки». Категория: Электрика. Ориентир по цене: 2 500–4 000 ₽.
+              </div>
+              <div class="job-card">
+                <div class="job-card-top">
+                  <span class="job-badge">Заказ</span>
+                  <span class="job-price">3 000 ₽</span>
+                </div>
+                <strong>Электрик на замену проводки</strong>
+                <span class="job-meta">Макеевка · Электрика</span>
+                <div class="job-actions"><span>Откликнуться</span><span>Чат</span></div>
+              </div>
+              <div class="msg msg-bot msg-typing"><span></span><span></span><span></span></div>
+            </div>
+            <div class="chat-input">Написать сообщение…</div>
+          </div>
+
+          <div class="float-card float-a">
+            <span class="float-ico">🔔</span>
+            <div><strong>Новый заказ по подписке</strong><small>Сантехник · Донецк · 2 500 ₽</small></div>
+          </div>
+          <div class="float-card float-b">
+            <span class="float-ico">⭐</span>
+            <div><strong>Рейтинг автора 4.9</strong><small>по отзывам после работы</small></div>
+          </div>
+          <div class="float-card float-c">
+            <span class="float-ico">🛡</span>
+            <div><strong>Авто-модерация</strong><small>проверка до публикации</small></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="features">
-      <h2>Что умеет бот</h2>
-      <p class="section__lead">Сделано для реальных шабашек, а не для «удалёнки с доходом 300к».</p>
-      <div class="grid features">
-        <article class="card">
-          <div class="card__icon">📍</div>
-          <h3>Город и категория</h3>
-          <p>Тысячи населённых пунктов по ОКТМО: не только крупные города, но и посёлки.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">📢</div>
-          <h3>Объявление за минуту</h3>
-          <p>Ищете исполнителя или работу — тип, категория, цена, контакт, публикация.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">💬</div>
-          <h3>Отклик со своей ценой</h3>
-          <p>Можно откликнуться и предложить свою сумму за работу — заказчик видит все предложения.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">🔔</div>
-          <h3>Подписки</h3>
-          <p>Уведомления о новых заказах по региону и категории — чтобы не мониторить чаты вручную.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">🛡️</div>
-          <h3>Безопасность</h3>
-          <p>Предупреждение при отклике, жалобы, чёрный список, модерация объявлений. Сделки — на ответственности сторон.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">⭐</div>
-          <h3>Рейтинг</h3>
-          <p>Отзывы после работы помогают отличать надёжных исполнителей и заказчиков.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">🔗</div>
-          <h3>Привязка аккаунтов</h3>
-          <p>Свяжите Telegram и VK (скоро и MAX): один профиль, объявления и уведомления там, где вам удобно.</p>
-        </article>
-        <article class="card">
-          <div class="card__icon">🌐</div>
-          <h3>Три площадки</h3>
-          <p>Общая база объявлений: опубликовали в одном месте — видно и в Telegram, и в VK, и в MAX.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section--alt" id="tariffs">
+    <section class="section" id="roles">
       <div class="container">
-        <h2>Тарифы</h2>
-        <p class="section__lead">Публикация и поиск доступны бесплатно. VIP — для тех, кто пользуется регулярно.</p>
-        <div class="grid tariffs">
-          <article class="tariff">
+        <div class="section-head reveal">
+          <p class="eyebrow">Кому подходит</p>
+          <h2>Одна площадка — две роли</h2>
+          <p class="section-lead">Выберите, кем вы пришли в бот: можно искать подработку, заказывать услуги — или делать и то, и другое.</p>
+        </div>
+
+        <div class="role-grid">
+          <article class="role-card reveal">
+            <div class="role-icon">🧰</div>
+            <h3>Ищу работу</h3>
+            <p>Найдите разовый заказ или постоянную подработку в своём городе.</p>
+            <ul class="check-list">
+              <li>Поиск по городу, категории и цене</li>
+              <li>Подписки на новые объявления</li>
+              <li>Отклик со своей ценой и комментарием</li>
+              <li>Чат с заказчиком внутри бота</li>
+              <li>Рейтинг и отзывы после работы</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Выбрать роль «Ищу работу»</a>
+          </article>
+
+          <article class="role-card reveal">
+            <div class="role-icon">📋</div>
+            <h3>Нужен исполнитель</h3>
+            <p>Разместите объявление за минуту — вручную или с помощью ИИ.</p>
+            <ul class="check-list">
+              <li>Умное объявление: ИИ оформит текст и подскажет цену</li>
+              <li>Фото, цена, город и категория</li>
+              <li>Отклики с предложениями цены</li>
+              <li>Поднять, выделить, продлить или убрать в архив</li>
+              <li>Жалобы и чёрный список нежелательных пользователей</li>
+            </ul>
+            <a class="btn btn-ghost" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Выбрать роль «Нужен исполнитель»</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Возможности</p>
+          <h2>Всё для шабашки — в одном боте</h2>
+          <p class="section-lead">Не чаты с сотнями сообщений, а понятные карточки, фильтры и уведомления.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">✨</div>
+            <h3>Умное объявление с ИИ</h3>
+            <p>Опишите задачу своими словами — ИИ задаст уточняющие вопросы, составит заголовок и текст, подскажет категорию, ориентир по цене и что снять на фото. Всё можно поправить или написать заново.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📍</div>
+            <h3>2 968 населённых пунктов</h3>
+            <p>База ОКТМО: города, посёлки и сёла ДНР, ЛНР, Запорожской и Херсонской областей. Город из профиля подставляется в поиск автоматически.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔎</div>
+            <h3>Поиск и фильтры</h3>
+            <p>Категория, тип объявления, цена, город и регион. Сортировка — по новизне, дешевле, дороже или рейтингу автора. Настройки можно сохранить в профиле.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🏷️</div>
+            <h3>Биржа заказов</h3>
+            <p>В поиск встроены объявления из открытых источников с пометкой источника. Биржу можно включить или выключить в фильтрах и в настройках профиля.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">💬</div>
+            <h3>Отклик со своей ценой</h3>
+            <p>Предложите свою сумму и короткий комментарий. Перед откликом бот напомнит о безопасности, а автору объявления придёт уведомление.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">💌</div>
+            <h3>Чат по объявлению</h3>
+            <p>Общайтесь внутри бота: история последних сообщений сохраняется, новые ответы приходят уведомлением, а непрочитанные диалоги видны в меню.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔔</div>
+            <h3>Подписки на новые заказы</h3>
+            <p>Выберите регион, город и категорию — или сразу все категории на VIP и VIP+. Интервал уведомлений зависит от тарифа: раз в час, каждые 30 минут или сразу.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">⭐</div>
+            <h3>Рейтинг и отзывы</h3>
+            <p>После работы оцените исполнителя или заказчика. Рейтинг виден в карточках объявлений и помогает выбрать надёжного человека.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🚫</div>
+            <h3>Чёрный список и жалобы</h3>
+            <p>Блокируйте нежелательных пользователей в профиле и жалуйтесь на объявления — жалобы попадают администрации, а ЧС скрывает их объявления.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🛡️</div>
+            <h3>Проверка контактов</h3>
+            <p>В объявлении можно указать только свой телефон, @username или страницу VK. Чужие контакты бот не пропустит — так меньше спама и обмана.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔗</div>
+            <h3>Один аккаунт — Telegram и VK</h3>
+            <p>Привяжите аккаунты, чтобы продолжать с любого устройства: объявления, подписки и переписка остаются с вами. Бот в MAX готовится к запуску.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📸</div>
+            <h3>Фото и модерация</h3>
+            <p>Добавляйте фото к объявлению. Автомодерация проверяет текст и изображения до публикации, спорные случаи уходят на ручную проверку.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Как это работает</p>
+          <h2>От идеи до заказа — четыре шага</h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">1</span>
+            <h3>Запустите бота</h3>
+            <p>Выберите роль — «Ищу работу» или «Нужен исполнитель» — и укажите регион с населённым пунктом. Это займёт меньше минуты.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">2</span>
+            <h3>Создайте объявление или настройте поиск</h3>
+            <p>Опишите задачу в свободной форме — ИИ оформит карточку. Или подпишитесь на новые объявления в своём городе и категории.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">3</span>
+            <h3>Откликайтесь и общайтесь</h3>
+            <p>Предложите цену и комментарий. После предупреждения о безопасности откроются контакты, а детали удобно обсудить в чате бота.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">4</span>
+            <h3>Оцените результат</h3>
+            <p>Договоритесь напрямую, а после работы оставьте отзыв. Рейтинг увидят другие пользователи — так проще выбрать надёжных людей.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="exchange">
+      <div class="container exchange-grid">
+        <div class="exchange-text reveal">
+          <p class="eyebrow">Биржа</p>
+          <h2>Больше заказов — в одном поиске</h2>
+          <p class="section-lead">В поиск «Шабашки» встроена биржа: объявления из открытых источников с пометкой, откуда они пришли. Не нужно проверять десяток чатов — подходящие заказы попадают в общую ленту.</p>
+          <ul class="check-list">
+            <li>Пометка источника прямо в карточке объявления</li>
+            <li>Переключатель биржи в фильтрах поиска</li>
+            <li>Настройка по умолчанию в профиле — можно отключить навсегда</li>
+          </ul>
+          <p class="note">Актуальность внешних объявлений не гарантируется: проверяйте контакты и не переводите предоплату незнакомым людям.</p>
+        </div>
+
+        <div class="exchange-visual reveal" aria-hidden="true">
+          <div class="exchange-card">
+            <div class="exchange-card-top">
+              <span class="exchange-source">🏷️ Биржа · внешний источник</span>
+              <span class="exchange-price">2 000 ₽</span>
+            </div>
+            <strong>Помощь на складе — разгрузка машины</strong>
+            <span class="exchange-meta">Макеевка · Разное</span>
+            <p>Нужны двое на 3 часа сегодня после обеда. Оплата по факту выполнения.</p>
+            <div class="exchange-tags"><span>Разово</span><span>Сегодня</span><span>2 человека</span></div>
+          </div>
+          <div class="exchange-toggle">
+            <span>Показывать биржу в поиске</span>
+            <span class="switch is-on"><span></span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tariffs">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Тарифы</p>
+          <h2>Бесплатно для старта, VIP — для регулярных заказов</h2>
+          <p class="section-lead">Публикация, поиск, отклики и чат доступны на Free. Тарифы расширяют лимиты и ускоряют уведомления.</p>
+        </div>
+
+        <div class="billing-toggle reveal" role="group" aria-label="Срок тарифа">
+          <button type="button" class="period-btn is-active" data-period="30" aria-pressed="true">30 дней</button>
+          <button type="button" class="period-btn" data-period="90" aria-pressed="false">90 дней <span class="save">−16%</span></button>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
             <h3>Free</h3>
-            <p class="tariff__price">0 ₽</p>
-            <ul>
-              <li>До 5 активных объявлений, 5 новых в день</li>
-              <li>Срок объявления 7 дней</li>
-              <li>До 2 подписок на фильтры</li>
-              <li>Дайджест раз в час</li>
-              <li>Поиск и отклики</li>
+            <p class="price-desc">Чтобы попробовать и пользоваться время от времени</p>
+            <div class="price-line"><span class="price-rub">0 ₽</span></div>
+            <p class="price-sub">навсегда</p>
+            <ul class="check-list">
+              <li>До 5 активных объявлений</li>
+              <li>5 новых объявлений в день</li>
+              <li>Срок объявления — 7 дней</li>
+              <li>До 2 подписок на поиск</li>
+              <li>Уведомления раз в час</li>
+              <li>3 сообщения подряд в чате</li>
+              <li>Поиск, биржа, отклики, отзывы</li>
             </ul>
+            <a class="btn btn-ghost btn-block" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Начать бесплатно</a>
           </article>
-          <article class="tariff tariff--accent">
-            <span class="tariff__badge">Популярный</span>
+
+          <article class="price-card price-card--featured reveal">
+            <span class="price-badge">Популярный</span>
             <h3>VIP</h3>
-            <p class="tariff__price">199 ₽ <span>или 99 ★</span> <small>/ 30 дней</small></p>
-            <ul>
-              <li>До 10 подписок</li>
-              <li>«Все категории» в подписках</li>
-              <li>До 10 объявлений, срок 14 дней</li>
+            <p class="price-desc">Для тех, кто ищет или заказывает регулярно</p>
+            <div class="price-line">
+              <span class="price-rub" data-rub-30="199" data-rub-90="499">199 ₽</span>
+              <span class="price-stars" data-stars-30="99" data-stars-90="249">или 99 ★</span>
+            </div>
+            <p class="price-sub" data-sub-30="за 30 дней" data-sub-90="за 90 дней">за 30 дней</p>
+            <ul class="check-list">
+              <li>До 10 активных объявлений</li>
+              <li>8 новых объявлений в день</li>
+              <li>Срок объявления — 14 дней</li>
+              <li>До 10 подписок, включая «все категории»</li>
               <li>Уведомления каждые 30 минут</li>
-              <li>1 бесплатное поднятие / мес</li>
+              <li>5 сообщений подряд в чате</li>
+              <li>1 бесплатное поднятие в месяц</li>
             </ul>
+            <a class="btn btn-tg btn-block" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Подключить VIP</a>
           </article>
-          <article class="tariff">
+
+          <article class="price-card reveal">
             <h3>VIP+</h3>
-            <p class="tariff__price">399 ₽ <span>или 199 ★</span> <small>/ 30 дней</small></p>
-            <ul>
-              <li>До 30 подписок</li>
-              <li>До 25 объявлений, срок 30 дней</li>
-              <li>Оповещения сразу после публикации</li>
-              <li>3 поднятия / мес</li>
-              <li>1 выделение объявления на 3 дня</li>
+            <p class="price-desc">Максимум объявлений и мгновенные уведомления</p>
+            <div class="price-line">
+              <span class="price-rub" data-rub-30="399" data-rub-90="999">399 ₽</span>
+              <span class="price-stars" data-stars-30="199" data-stars-90="499">или 199 ★</span>
+            </div>
+            <p class="price-sub" data-sub-30="за 30 дней" data-sub-90="за 90 дней">за 30 дней</p>
+            <ul class="check-list">
+              <li>До 25 активных объявлений</li>
+              <li>15 новых объявлений в день</li>
+              <li>Срок объявления — 30 дней</li>
+              <li>До 30 подписок, включая «все категории»</li>
+              <li>Уведомления сразу после публикации</li>
+              <li>10 сообщений подряд в чате</li>
+              <li>3 поднятия и 1 выделение в месяц</li>
             </ul>
+            <a class="btn btn-ghost btn-block" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Подключить VIP+</a>
           </article>
         </div>
-        <div class="extras">
-          <h3>На 90 дней — выгоднее на 15%</h3>
-          <ul class="extras__list">
-            <li><strong>VIP 90 дней</strong> — 499 ₽ / 249 ★</li>
-            <li><strong>VIP+ 90 дней</strong> — 999 ₽ / 499 ★</li>
-          </ul>
+
+        <div class="extras reveal">
           <h3>Разовые услуги</h3>
-          <ul class="extras__list">
-            <li><strong>Поднятие</strong> — 49 ₽ / 25 ★ (не чаще раза в 12 часов)</li>
-            <li><strong>Выделение 3 дня</strong> — 99 ₽ / 49 ★</li>
-            <li><strong>Выделение 7 дней</strong> — 149 ₽ / 75 ★</li>
-            <li><strong>Поднятие + выделение 3 дня</strong> — 129 ₽ / 65 ★</li>
-          </ul>
-          <p class="muted">Оплата: Telegram Stars в Telegram; рубли — ЮKassa (Telegram и VK), ЮMoney (MAX). Актуальные условия и состав тарифа — в боте, раздел «Тариф».</p>
+          <div class="extras-grid">
+            <div class="extra-card">
+              <strong>Поднятие объявления</strong>
+              <span>49 ₽ <small>или 25 ★</small></span>
+              <p>Выше в поиске, не чаще раза в 12 часов</p>
+            </div>
+            <div class="extra-card">
+              <strong>Выделение на 3 дня</strong>
+              <span>99 ₽ <small>или 49 ★</small></span>
+              <p>Заметная кнопка в ленте</p>
+            </div>
+            <div class="extra-card">
+              <strong>Выделение на 7 дней</strong>
+              <span>149 ₽ <small>или 75 ★</small></span>
+              <p>Неделя приоритета в поиске</p>
+            </div>
+            <div class="extra-card">
+              <strong>Поднятие + выделение на 3 дня</strong>
+              <span>129 ₽ <small>или 65 ★</small></span>
+              <p>Комплекс для срочного заказа</p>
+            </div>
+          </div>
+          <p class="tariff-note">Оплата: Telegram Stars и ЮKassa в Telegram и ВКонтакте, ЮMoney в MAX после запуска. Повышение VIP → VIP+ — доплата за оставшиеся дни. Актуальные условия — в разделе «Тарифы» бота.</p>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="channels">
-      <h2>Каналы и сообщества</h2>
-      <p class="section__lead">Новости бота, подборки объявлений, обновления.</p>
-      <div class="grid channels">
-        <a class="channel" href="https://t.me/rabota_nr" target="_blank" rel="noopener" id="ch-tg">
-          <span class="channel__name">Telegram-канал</span>
-          <span class="channel__hint">t.me/rabota_nr</span>
-        </a>
-        <a class="channel" href="https://vk.com/rabotanr" target="_blank" rel="noopener" id="ch-vk">
-          <span class="channel__name">ВКонтакте</span>
-          <span class="channel__hint">vk.com/rabotanr</span>
-        </a>
-        <span class="channel channel--soon" id="ch-max">
-          <span class="channel__name">MAX</span>
-          <span class="channel__hint">Бот готовится к запуску</span>
-        </span>
+    <section class="section section-alt" id="safety">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Безопасность</p>
+          <h2>Сделки — напрямую, но с подстраховкой</h2>
+        </div>
+
+        <div class="safety-grid">
+          <article class="safety-card reveal">
+            <div class="feature-icon">🛡️</div>
+            <h3>Проверка объявлений</h3>
+            <p>Автомодерация проверяет текст и фото до публикации. Запрещённые темы отклоняются, спорные объявления попадают на ручную проверку.</p>
+          </article>
+          <article class="safety-card reveal">
+            <div class="feature-icon">🔐</div>
+            <h3>Только свои контакты</h3>
+            <p>Бот не даёт указать чужой телефон или чужой @username. Перед откликом показывается предупреждение о безопасности.</p>
+          </article>
+          <article class="safety-card reveal">
+            <div class="feature-icon">🚨</div>
+            <h3>Жалобы и чёрный список</h3>
+            <p>Жалоба уходит администрации, а пользователя можно добавить в ЧС в профиле — его объявления и отклики будут скрыты.</p>
+          </article>
+        </div>
+
+        <div class="warning-box reveal" role="note">
+          <strong>Важно помнить</strong>
+          <p>Если вас просят о противоправных или террористических действиях — сохраните переписку, заблокируйте контакт и обратитесь в полицию: <b>102</b> или <b>112</b>, горячая линия МВД <b>8-800-222-74-47</b>. Бот и администрация не несут ответственности за действия пользователей. Размещайте и откликайтесь только на законные предложения.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section cta-final container">
-      <h2>Начать</h2>
-      <p>Откройте бота на удобной площадке и выберите роль — исполнитель или заказчик.</p>
-      <div class="cta-row">
-        <a class="btn btn--tg" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Telegram</a>
-        <a class="btn btn--vk" href="https://vk.com/rabotanr" target="_blank" rel="noopener">VK</a>
-        <a class="btn btn--max btn--soon" href="#channels" aria-disabled="true">MAX — скоро</a>
-        <a class="btn btn--tg" href="https://t.me/rabota_nr" target="_blank" rel="noopener" style="background:#1b2838;border:1px solid rgba(245,166,35,.4)">Канал</a>
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Вопросы и ответы</p>
+          <h2>Коротко о главном</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Сколько стоит пользоваться «Шабашкой»?</summary>
+            <p>Базовые возможности — публикация, поиск, отклики, чат, отзывы и биржа — бесплатны на тарифе Free. VIP и VIP+ расширяют лимиты объявлений и подписок, ускоряют уведомления и добавляют бесплатные поднятия и выделения. Тарифы можно оформить в боте.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как разместить объявление?</summary>
+            <p>Откройте бота, выберите роль «Нужен исполнитель» и нажмите «Разместить объявление». Опишите задачу своими словами — можно использовать умное объявление с ИИ — укажите город, цену, при желании добавьте фото и контакт для связи. После проверки объявление появится в поиске.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Что такое умное объявление с ИИ?</summary>
+            <p>Вы пишете задачу обычными словами, например «нужен электрик, заменить проводку, материал есть». ИИ задаёт уточняющие вопросы, составляет заголовок и описание, подсказывает категорию, ориентир по цене и что снять на фото. Любой шаг можно пропустить, исправить или написать объявление заново вручную.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Что такое биржа заказов?</summary>
+            <p>Это объявления из открытых источников, которые добавляются в общую ленту с пометкой источника. Биржу можно отключить в фильтрах поиска или убрать из поиска по умолчанию в настройках профиля. Достоверность внешних объявлений не гарантируется — проверяйте контакты перед договорённостью.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как получать уведомления о новых заказах?</summary>
+            <p>Создайте подписку: выберите регион, город и категорию — или «любой» вариант. На Free доступно 2 подписки и уведомления раз в час, на VIP — до 10 подписок и уведомления каждые 30 минут, на VIP+ — до 30 подписок, «все категории» и мгновенные уведомления.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли пользоваться ботом и в Telegram, и во ВКонтакте?</summary>
+            <p>Да. Бот работает в Telegram и ВКонтакте, а аккаунты можно привязать к одному профилю — объявления, подписки и переписка будут доступны на обеих площадках. Бот в MAX готовится к запуску, следите за новостями в канале.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как оплатить тариф или разовую услугу?</summary>
+            <p>В Telegram доступны Telegram Stars и ЮKassa, во ВКонтакте — ЮKassa, в MAX после запуска — ЮMoney. Если у вас VIP и вы хотите VIP+, бот предложит доплату за оставшиеся дни тарифа.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Кто видит мой телефон и контакты?</summary>
+            <p>Контакты, указанные в объявлении или профиле, показываются другому пользователю после отклика — это нужно для связи по работе. В объявлении можно указать только собственный телефон, @username или страницу VK. В Telegram номер телефона скрыт под спойлером.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как пожаловаться на объявление или заблокировать пользователя?</summary>
+            <p>На карточке объявления есть кнопки «Пожаловаться» и «В ЧС». Жалоба уходит администрации, а добавленный в чёрный список пользователь скрывается из поиска и не сможет беспокоить вас. Список заблокированных есть в профиле.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Почему объявление не появилось сразу?</summary>
+            <p>Все объявления проходят проверку. Обычно публикация занимает несколько секунд, но если автоматическая модерация сомневается, объявление попадает на ручную проверку. Статус виден в разделе «Мои объявления → На модерации».</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="start">
+      <div class="container">
+        <div class="cta-box reveal">
+          <img class="cta-logo" src="logo-512.png" alt="Логотип Шабашка Новороссия" width="140" height="140" />
+          <h2>Начните прямо сейчас</h2>
+          <p>Откройте бота в удобной площадке, выберите роль и город — первые объявления и отклики доступны бесплатно.</p>
+          <div class="cta-row cta-row--center">
+            <a class="btn btn-tg btn-lg" href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Открыть в Telegram</a>
+            <a class="btn btn-vk btn-lg" href="https://vk.com/rabotanr" target="_blank" rel="noopener">Открыть во ВКонтакте</a>
+            <span class="btn btn-max btn-lg is-soon" aria-disabled="true">MAX <small>скоро</small></span>
+          </div>
+          <p class="cta-links">
+            Новости и подборки:
+            <a href="https://t.me/rabota_nr" target="_blank" rel="noopener">Telegram-канал</a> ·
+            <a href="https://vk.com/rabotanr" target="_blank" rel="noopener">ВКонтакте</a>
+          </p>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div>
-        <strong>Шабашка Новороссия</strong>
-        <p class="muted">Площадка объявлений о подработке. Не является гарантом сделок.</p>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="Шабашка Новороссия — на главную">
+          <img class="brand-logo" src="logo-192.png" alt="" width="44" height="44" />
+          <span class="brand-text">
+            <strong>Шабашка</strong>
+            <span>Новороссия</span>
+          </span>
+        </a>
+        <p>Площадка объявлений о подработке и разовых услугах в ДНР, ЛНР, Запорожской и Херсонской областях. Не является работодателем и гарантом сделок.</p>
       </div>
-      <div class="footer__links">
-        <a href="https://t.me/rabota_nr" target="_blank" rel="noopener">Канал</a>
+      <div class="footer-col">
+        <h4>Разделы</h4>
+        <a href="#features">Возможности</a>
+        <a href="#how">Как работает</a>
+        <a href="#exchange">Биржа</a>
+        <a href="#tariffs">Тарифы</a>
+        <a href="#faq">Вопросы</a>
+      </div>
+      <div class="footer-col">
+        <h4>Площадки</h4>
+        <a href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Telegram-бот</a>
         <a href="https://vk.com/rabotanr" target="_blank" rel="noopener">ВКонтакте</a>
+        <span class="is-muted">MAX — скоро</span>
+        <a href="https://t.me/rabota_nr" target="_blank" rel="noopener">Telegram-канал</a>
+      </div>
+      <div class="footer-col">
+        <h4>Документы</h4>
+        <a href="rules.html">Правила и безопасность</a>
         <a href="privacy.html">Политика конфиденциальности</a>
-        <a href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Бот</a>
+        <a href="https://t.me/RabotaNR_bot" target="_blank" rel="noopener">Связь с администратором</a>
       </div>
     </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Шабашка Новороссия</span>
+      <span>rabotanr.online</span>
+    </div>
   </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх">↑</button>
+  <script src="app.js" defer></script>
 </body>
 </html>

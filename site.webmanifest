@@ -1,0 +1,25 @@
+{
+  "name": "Шабашка Новороссия",
+  "short_name": "Шабашка",
+  "description": "Подработки и разовые заказы в ДНР, ЛНР, Запорожской и Херсонской областях.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#071426",
+  "theme_color": "#071426",
+  "icons": [
+    {
+      "src": "logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,37 +1,23 @@
-# RabotaNR — лендинг «Шабашка Новороссия»
+# RabotaNR — сайт «Шабашка Новороссия»
 
-Статический сайт для GitHub Pages.
+Статический сайт https://rabotanr.online (GitHub Pages и клон на VDS `/home/shabashka/site`).
 
 ## Страницы
 
-- `index.html` — лендинг: описание, фичи, тарифы, кнопки ботов, каналы
+- `index.html` — главная: возможности бота, роли, биржа, тарифы, безопасность, FAQ, кнопки Telegram / VK / MAX (скоро)
+- `rules.html` — правила сервиса и безопасность
 - `privacy.html` — политика конфиденциальности
-- `styles.css` — стили (адаптив mobile/desktop)
 
-## GitHub Pages
+## Файлы
 
-1. Repo **Settings → Pages**
-2. Source: **Deploy from a branch**
-3. Branch: `main`, folder: `/ (root)`
-4. Сохраните. Сайт будет на `https://dustixlive.github.io/RabotaNR/`
+- `styles.css` — общие стили (тёмная тема, адаптив, анимации)
+- `app.js` — мобильное меню, анимации появления, счётчики, переключатель срока тарифа, FAQ
+- `LogoRabotaNR.png` — исходный логотип 1024×1024
+- `logo-512.png`, `logo-192.png`, `logo-32.png`, `apple-touch-icon.png` — иконки из логотипа
+- `og-image.png` — превью для соцсетей 1200×630
+- `site.webmanifest`, `robots.txt`, `sitemap.xml`
 
-(Имя пользователя в URL зависит от вашего GitHub username.)
+## Деплой
 
-## Ссылки, которые нужно подставить
-
-В `index.html` сейчас:
-
-| Элемент | Статус |
-|--------|--------|
-| Telegram-бот | `https://t.me/RabotaNR_bot` |
-| MAX бот | заглушка `#` — вставьте URL |
-| VK бот / сообщество | заглушка `#` |
-| Каналы TG / MAX / VK | заглушки `#` |
-
-## Локальный просмотр
-
-Откройте `index.html` в браузере или:
-
-```bash
-python -m http.server 8080
-```
+Изменения — только через Git: коммит и пуш в `DustixLive/RabotaNR` (ветка `main`).
+На VDS обновление: `cd /home/shabashka/site && git pull --ff-only`.
