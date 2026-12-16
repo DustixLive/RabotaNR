@@ -15,7 +15,7 @@
 - `LogoRabotaNR.png` — исходный логотип 1024×1024
 - `logo-512.png`, `logo-192.png`, `logo-32.png`, `apple-touch-icon.png` — иконки из логотипа
 - `og-image.png` — превью для соцсетей 1200×630
-- `site.webmanifest`, `robots.txt`, `sitemap.xml`
+- `manifest.json`, `robots.txt`, `sitemap.xml`
 
 ## Деплой
 
