@@ -327,6 +327,12 @@ ul, ol { margin: 0; padding: 0; }
 .btn-max {
   background: linear-gradient(135deg, #9b72ff, #6d3fe0);
   color: #fff;
+  box-shadow: 0 12px 28px rgba(139, 92, 246, 0.34);
+}
+
+.btn-max:hover {
+  color: #fff;
+  box-shadow: 0 16px 34px rgba(139, 92, 246, 0.48);
 }
 
 .btn-max.is-soon {
